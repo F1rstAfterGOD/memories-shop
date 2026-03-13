@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEMORIES - Готическая Мода</title>
+    <link rel="icon" type="image/x-icon" href="favicon.jfif">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="gothic-cross">✟</div>
+            <div class="loading-text">MEMORIES</div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">MEMORIES</div>
+            
+            <div class="nav-links">
+                <a href="#home">Главная</a>
+                <a href="#catalog">Каталог</a>
+                <a href="#collections">Коллекции</a>
+                <a href="#lookbook">Lookbook</a>
+                <a href="#about">О нас</a>
+            </div>
+
+            <div class="nav-icons">
+                <button class="icon-btn search-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <button class="icon-btn wishlist-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                    <span class="badge">0</span>
+                </button>
+                <button class="icon-btn cart-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="badge">0</span>
+                </button>
+            </div>
+
+            <div class="burger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-content">
+            <a href="#home">Главная</a>
+            <a href="#catalog">Каталог</a>
+            <a href="#collections">Коллекции</a>
+            <a href="#lookbook">Lookbook</a>
+            <a href="#about">О нас</a>
+        </div>
+    </div>
+
+    <!-- Анимированные частицы -->
+    <div class="particles"></div>
+
+    <!-- Hero секция -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="smoke"></div>
+        <div class="hero-content">
+            <div class="hero-ornament top">✦</div>
+            <h1 class="hero-title">EMBRACE THE DARKNESS</h1>
+            <p class="hero-subtitle">Совершенная коллекция готической моды</p>
+            <button class="btn-primary">Смотреть коллекцию</button>
+            <div class="hero-ornament bottom">✦</div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Листайте вниз</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- Категории -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="ornament-left">◆</span>
+                ЧТО МЫ ПРЕДЛАГАЕМ
+                <span class="ornament-right">◆</span>
+            </h2>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-image">
+                        <div class="category-overlay">
+                            <h3>Тишки</h3>
+                            <p>Викторианская элегантность</p>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <div class="category-overlay">
+                            <h3>Худаки</h3>
+                            <p>Изысканные силуэты</p>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <div class="category-overlay">
+                            <h3>Аксессуары</h3>
+                            <p>Темные детали</p>
+                            
+                        </div>
+                    </div>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <div class="category-overlay">
+                            <h3>Кепки</h3>
+                            <p>Мистический стиль</p>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Каталог товаров -->
+    <section id="catalog" class="catalog">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="ornament-left">◆</span>
+                НОВИНКИ
+                <span class="ornament-right">◆</span>
+            </h2>
+            
+            <div class="catalog-filters">
+                <button class="filter-btn active">Все</button>
+                <button class="filter-btn">Платья</button>
+                <button class="filter-btn">Корсеты</button>
+                <button class="filter-btn">Аксессуары</button>
+                <button class="filter-btn">Верхняя одежда</button>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-badge">NEW</div>
+                        <button class="wishlist-icon">♡</button>
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">Быстрый просмотр</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Викторианское платье</h3>
+                        <p class="product-category">Платья</p>
+                        <div class="product-price">
+                            <span class="price" data-price="12990">12 990 ₽</span>
+                        </div>
+                        <button class="btn-add-to-cart" data-id="1" data-name="Викторианское платье" data-price="12990" data-image="products/product1.jpg">Добавить в корзину</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-badge sale">SALE</div>
+                        <button class="wishlist-icon">♡</button>
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">Быстрый просмотр</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Кружевной корсет</h3>
+                        <p class="product-category">Корсеты</p>
+                        <div class="product-price">
+                            <span class="price-old">8 990 ₽</span>
+                            <span class="price" data-price="6990">6 990 ₽</span>
+                        </div>
+                        <button class="btn-add-to-cart" data-id="2" data-name="Кружевной корсет" data-price="6990" data-image="products/product2.jpg">Добавить в корзину</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <button class="wishlist-icon">♡</button>
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">Быстрый просмотр</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Готическое пальто</h3>
+                        <p class="product-category">Верхняя одежда</p>
+                        <div class="product-price">
+                            <span class="price" data-price="18990">18 990 ₽</span>
+                        </div>
+                        <button class="btn-add-to-cart" data-id="3" data-name="Готическое пальто" data-price="18990" data-image="products/product3.jpg">Добавить в корзину</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-badge">NEW</div>
+                        <button class="wishlist-icon">♡</button>
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">Быстрый просмотр</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Чокер с крестом</h3>
+                        <p class="product-category">Аксессуары</p>
+                        <div class="product-price">
+                            <span class="price" data-price="2490">2 490 ₽</span>
+                        </div>
+                        <button class="btn-add-to-cart" data-id="4" data-name="Чокер с крестом" data-price="2490" data-image="products/product4.jpg">Добавить в корзину</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <button class="wishlist-icon">♡</button>
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">Быстрый просмотр</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Бархатное платье</h3>
+                        <p class="product-category">Платья</p>
+                        <div class="product-price">
+                            <span class="price">14 990 ₽</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <button class="wishlist-icon">♡</button>
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">Быстрый просмотр</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Кожаный корсет</h3>
+                        <p class="product-category">Корсеты</p>
+                        <div class="product-price">
+                            <span class="price">9 990 ₽</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="product-badge">NEW</div>
+                        <button class="wishlist-icon">♡</button>
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">Быстрый просмотр</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Длинное пальто</h3>
+                        <p class="product-category">Верхняя одежда</p>
+                        <div class="product-price">
+                            <span class="price">22 990 ₽</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <button class="wishlist-icon">♡</button>
+                        <div class="product-overlay">
+                            <button class="btn-quick-view">Быстрый просмотр</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Серебряные серьги</h3>
+                        <p class="product-category">Аксессуары</p>
+                        <div class="product-price">
+                            <span class="price">3 490 ₽</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="load-more">
+                <button class="btn-primary">Загрузить еще</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Коллекции -->
+    <section id="collections" class="collections">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="ornament-left">◆</span>
+                КОЛЛЕКЦИИ
+                <span class="ornament-right">◆</span>
+            </h2>
+            <div class="collections-grid">
+                <div class="collection-card large">
+                    <div class="collection-content">
+                        <h3>PENTAGRAM</h3>
+                        <p>Тёмная сторона альтернативного мира</p>
+                        <button class="btn-secondary">Смотреть коллекцию</button>
+                    </div>
+                </div>
+                <div class="collection-card">
+                    <div class="collection-content">
+                        <h3>FUCK SYSTEM</h3>
+                        <p>Ненависть к стандартам и системе</p>
+                        <button class="btn-secondary">Смотреть</button>
+                    </div>
+                </div>
+                <div class="collection-card">
+                    <div class="collection-content">
+                        <h3>TWENTY AND OUT</h3>
+                        <p>смерение</p>
+                        <button class="btn-secondary">Смотреть</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lookbook -->
+    <section id="lookbook" class="lookbook">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="ornament-left">◆</span>
+                LOOKBOOK
+                <span class="ornament-right">◆</span>
+            </h2>
+            <div class="lookbook-grid">
+                <div class="lookbook-item">
+                    <div class="lookbook-overlay">
+                        <h3>Look 01</h3>
+                        <p>Элегантность в темноте</p>
+                    </div>
+                </div>
+                <div class="lookbook-item">
+                    <div class="lookbook-overlay">
+                        <h3>Look 02</h3>
+                        <p>Викторианский шик</p>
+                    </div>
+                </div>
+                <div class="lookbook-item">
+                    <div class="lookbook-overlay">
+                        <h3>Look 03</h3>
+                        <p>Мистическая красота</p>
+                    </div>
+                </div>
+                <div class="lookbook-item">
+                    <div class="lookbook-overlay">
+                        <h3>Look 04</h3>
+                        <p>Темная романтика</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="ornament-left">◆</span>
+                ОТЗЫВЫ
+                <span class="ornament-right">◆</span>
+            </h2>
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Невероятное качество и уникальный дизайн. Каждая вещь - произведение искусства. Я в восторге от своего викторианского платья!"</p>
+                    <div class="testimonial-author">
+                        <h4>Анастасия К.</h4>
+                        <p>Москва</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Наконец-то нашла магазин, который понимает готическую эстетику. Корсеты просто идеальны, а обслуживание на высшем уровне."</p>
+                    <div class="testimonial-author">
+                        <h4>Мария В.</h4>
+                        <p>Санкт-Петербург</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Качество материалов превосходит все ожидания. Это не просто одежда - это искусство, которое можно носить."</p>
+                    <div class="testimonial-author">
+                        <h4>Екатерина Л.</h4>
+                        <p>Казань</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-nav">
+                <button class="testimonial-prev">←</button>
+                <div class="testimonial-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button class="testimonial-next">→</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- О нас -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">
+                        <span class="ornament-left">◆</span>
+                        О НАС
+                        <span class="ornament-right">◆</span>
+                    </h2>
+                    <p>MEMORIES - это больше, чем просто магазин одежды. Это философия, образ жизни, воплощение темной эстетики и викторианской элегантности.</p>
+                    <p>Мы создаем уникальные изделия для тех, кто не боится выражать свою индивидуальность и находит красоту в темноте.</p>
+                    <p>Каждая вещь в нашей коллекции - это произведение искусства, созданное с любовью к деталям и уважением к готической культуре.</p>
+                    <button class="btn-primary">Узнать больше</button>
+                </div>
+                <div class="about-image">
+                    <div class="about-ornament"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MEMORIES</h3>
+                    <p>Готическая мода для креативных душ</p>
+                    <div class="social-links">
+                        <a href="#">Instagram</a>
+                        <a href="#">VK</a>
+                        <a href="#">Pinterest</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Информация</h4>
+                    <a href="#">О нас</a>
+                    <a href="#">Доставка</a>
+                    <a href="#">Оплата</a>
+                    <a href="#">Возврат</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Помощь</h4>
+                    <a href="#">Контакты</a>
+                    <a href="#">FAQ</a>
+                    <a href="#">Размеры</a>
+                    <a href="#">Уход за изделиями</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Подписка</h4>
+                    <p>Получайте новости о новых коллекциях</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Ваш email">
+                        <button>→</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MEMORIES. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно товара -->
+    <div class="modal" id="productModal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close">✕</button>
+            <div class="modal-grid">
+                <div class="modal-gallery">
+                    <div class="modal-main-image"></div>
+                    <div class="modal-thumbnails">
+                        <div class="thumbnail active"></div>
+                        <div class="thumbnail"></div>
+                        <div class="thumbnail"></div>
+                    </div>
+                </div>
+                <div class="modal-info">
+                    <h2 class="modal-title">Викторианское платье</h2>
+                    <div class="modal-price">12 990 ₽</div>
+                    <p class="modal-description">Элегантное викторианское платье из премиального бархата с кружевными вставками. Идеально для особых случаев и создания неповторимого готического образа.</p>
+                    <div class="modal-sizes">
+                        <h4>Размер:</h4>
+                        <div class="size-options">
+                            <button class="size-btn">XS</button>
+                            <button class="size-btn">S</button>
+                            <button class="size-btn active">M</button>
+                            <button class="size-btn">L</button>
+                            <button class="size-btn">XL</button>
+                        </div>
+                    </div>
+                    <div class="modal-actions">
+                        <button class="btn-primary modal-add-cart">Добавить в корзину</button>
+                        <button class="icon-btn wishlist-icon modal-wishlist">♡</button>
+                    </div>
+                    <div class="modal-details">
+                        <h4>Детали:</h4>
+                        <ul>
+                            <li>Материал: премиальный бархат</li>
+                            <li>Состав: 95% полиэстер, 5% эластан</li>
+                            <li>Уход: деликатная стирка</li>
+                            <li>Производство: Россия</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Боковая панель корзины -->
+    <div class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Корзина</h3>
+            <button class="cart-close">✕</button>
+        </div>
+        <div class="cart-items">
+            <div class="cart-empty">
+                <p>Корзина пуста</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Итого:</span>
+                <span class="total-price">0 ₽</span>
+            </div>
+            <button class="btn-primary">Оформить заказ</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
